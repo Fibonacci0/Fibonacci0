@@ -9,7 +9,5 @@ I make things
 - **Cloud**: AWS, Cloudflare,GCP, YandexCloud
 
 
-- 🌱 **Currently learning**: **Bash**, **C++**
-## 🌟 Stats & Achievements:
-![Fibonacci0's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Fibonacci0&show_icons=true&count_private=true)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Fibonacci0&layout=compact)  
+-  **learning**: **Bash**, **C++**
+[![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/Fibonacci0?cardType=level&fontFamily=&preferLogin=false)](https://git.io/awesome-stats-card)
