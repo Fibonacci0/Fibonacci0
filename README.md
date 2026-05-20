@@ -11,5 +11,4 @@ I make things
 
 -  **learning**: **Bash**, **C++**
 
--  
-[![Fibonacci0's GitHub stats](https://github-readme-stats.vercel.app/api?username=Fibonacci0)](https://github.com/anuraghazra/github-readme-stats)
+[![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/Fibonacci0?cardType=github&theme=dracula&fontFamily=&preferLogin=false)](https://git.io/awesome-stats-card)
