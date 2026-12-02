@@ -5,8 +5,8 @@ I make things
 - **Languages**: C#, Python, TypeScript, JavaScript, C++
 - **Web Frameworks**: ASP.NET, Django, NextJS 
 - **Tools I Use**: Burp Suite, **Nuclei**, **Custom Scripts**  
-- **Databases**: MSSQL, MySQL, SQLite
-- **Cloud**: AWS, Cloudflare,GCP, YandexCloud
+- **Databases**: MySQL(and mariaDB), MSSQL, SQLite
+- **Cloud**: AWS, Cloudflare, Google Cloud
 
 
 -  **learning**: **Bash**, **C++**
